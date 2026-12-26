@@ -1,0 +1,883 @@
+{
+  "slug": "celular-bajo-almohada",
+  "title": "¿Por qué NUNCA debes cargar tu celular debajo de la almohada?",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "hardCutLoop": true,
+  "emphasisWords": [
+    "celular",
+    "cargando",
+    "almohada",
+    "horno",
+    "calor",
+    "enfría",
+    "encierra",
+    "espuma",
+    "cobijas",
+    "termo",
+    "chispas",
+    "batería",
+    "daña",
+    "alenta",
+    "infla",
+    "litio",
+    "fuego",
+    "segundos",
+    "humo",
+    "despertar",
+    "mesa",
+    "dura",
+    "frío",
+    "nunca"
+  ],
+  "cast": {
+    "heroFlow": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "hoodie-street",
+      "color": "#eef1f6",
+      "accentColor": "#ffd84a",
+      "hat": "cap-backwards",
+      "hatColor": "#d9342b",
+      "shoes": "sneakers",
+      "tattoos": true,
+      "chain": "diamond",
+      "badge": ""
+    },
+    "amigo1": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "plain",
+      "color": "#2f5fd0",
+      "hat": "cap-visor",
+      "shoes": "sneakers",
+      "badge": ""
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "P1 Gancho · Macro celular naranja bajo almohada",
+      "t0": 0.0,
+      "t1": 2.0,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Si dejas tu celular cargando",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [-0.08, 1.05, 0.24],
+        "to": [-0.22, 0.92, 0.02],
+        "lookAt": [-0.46, 0.62, -0.68],
+        "lens": 42
+      },
+      "props": [
+        { "name": "phone_screen_video", "visible": false },
+        { "name": "phone_screen_orange", "visible": true },
+        { "name": "pillow_heat_glow", "visible": true }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 48 }],
+      "sfx": [{ "at": 0.06, "type": "pop" }]
+    },
+    {
+      "id": "s02",
+      "beat": "P1 Gancho · Salto fuera de la cama en tenis Jordan",
+      "t0": 2.0,
+      "t1": 4.3,
+      "set": "bedroomChargeWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "debajo de tu almohada…",
+      "camera": {
+        "move": "revealPullback",
+        "from": [0.0, 2.35, 3.6],
+        "to": [0.15, 2.65, 2.4],
+        "lookAt": [0.0, 0.96, 1.0],
+        "lens": 32
+      },
+      "props": [
+        { "name": "phone_screen_video", "visible": false },
+        { "name": "phone_screen_orange", "visible": true },
+        { "name": "pillow_heat_glow", "visible": true },
+        { "name": "pillow_smoke_plumes", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.1, 0.56, -0.55],
+          "moveTo": [0.0, 0.0, 1.2],
+          "jumpArc": 0.45,
+          "facing": 1,
+          "pose": "panic-run",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "smoke", "count": 34, "pos": [-0.78, 0.95, -1.0] }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }, { "at": 1.15, "type": "thud" }]
+    },
+    {
+      "id": "s03",
+      "beat": "P1 Gancho · Contrapicado bajo heroFlow cuerpo entero",
+      "t0": 4.3,
+      "t1": 6.5,
+      "set": "bedroomChargeWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "duermes encima de un horno.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.35, 0.32, 3.85],
+        "to": [0.15, 0.36, 3.6],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 32
+      },
+      "props": [
+        { "name": "phone_screen_video", "visible": false },
+        { "name": "phone_screen_orange", "visible": true },
+        { "name": "pillow_heat_glow", "visible": true },
+        { "name": "pillow_smoke_plumes", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 1.2],
+          "facing": -1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "grimace", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "impact-lines", "at": 0.08, "duration": 0.42, "pos": [-0.78, 1.05, -0.95] }],
+      "sfx": [{ "at": 0.05, "type": "thud" }]
+    },
+    {
+      "id": "s04",
+      "beat": "P2 Costumbre · whipPan recostado encima del centro de la cama",
+      "t0": 6.5,
+      "t1": 8.5,
+      "set": "bedroomChargeWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "Todos lo meten ahí",
+      "camera": {
+        "move": "whipPan",
+        "from": [0.35, 1.48, 2.55],
+        "to": [0.0, 1.38, 2.25],
+        "lookAt": [0.0, 0.88, -0.95],
+        "lens": 34
+      },
+      "props": [
+        { "name": "celular_hero", "from": [-0.15, 0.92, -0.52] },
+        { "name": "phone_screen_video", "visible": true },
+        { "name": "phone_screen_orange", "visible": false }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.68, 0.56, -0.82],
+          "rotZ": 1.32,
+          "facing": 1,
+          "pose": "stand",
+          "heldProp": "phone",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "flat", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 28 }],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }]
+    },
+    {
+      "id": "s05",
+      "beat": "P2 Costumbre · arcLeft rodeando la cama con heroFlow acostado",
+      "t0": 8.5,
+      "t1": 10.5,
+      "set": "bedroomChargeWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "para ver videos en la noche",
+      "camera": {
+        "move": "arcLeft",
+        "from": [1.15, 1.46, 2.15],
+        "to": [0.35, 1.38, 2.35],
+        "lookAt": [0.0, 0.88, -0.95],
+        "lens": 34
+      },
+      "props": [
+        { "name": "celular_hero", "from": [-0.15, 0.90, -0.52] },
+        { "name": "phone_screen_video", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.68, 0.56, -0.82],
+          "rotZ": 1.32,
+          "facing": 1,
+          "pose": "stand",
+          "heldProp": "phone",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 32 }],
+      "sfx": []
+    },
+    {
+      "id": "s06",
+      "beat": "P2 Costumbre · Bostezando desliza celular bajo almohada",
+      "t0": 10.5,
+      "t1": 12.5,
+      "set": "bedroomChargeWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "creyendo que no pasa nada.",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.1, 1.35, 2.25],
+        "to": [-0.25, 1.25, 1.95],
+        "lookAt": [-0.15, 0.86, -0.96],
+        "lens": 36
+      },
+      "props": [
+        {
+          "name": "celular_hero",
+          "from": [-0.08, 0.88, -0.55],
+          "moveTo": [-0.58, 0.58, -0.78]
+        },
+        { "name": "phone_screen_video", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.68, 0.56, -0.82],
+          "rotZ": 1.36,
+          "facing": 1,
+          "pose": "stand",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "flat", "mouth": "talk-o" },
+            { "at": 0.9, "face": "sleep", "brows": "flat", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 24 }],
+      "sfx": [{ "at": 0.75, "type": "pop" }]
+    },
+    {
+      "id": "s07",
+      "beat": "P3 Calor atrapado · whipPan a Zona Corte Térmico",
+      "t0": 12.5,
+      "t1": 14.8,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "Al cargar, la batería produce calor.",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [27.4, 2.1, -13.1],
+        "to": [28.0, 1.85, -13.8],
+        "lookAt": [28.0, 1.65, -17.36],
+        "lens": 38
+      },
+      "props": [
+        { "name": "bateria_caliente", "visible": true },
+        { "name": "calor_ondas_amarillas", "visible": true, "bounce": { "amp": 0.14, "freq": 2.0 } }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 44 }],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }, { "at": 0.4, "type": "sparkle" }]
+    },
+    {
+      "id": "s08",
+      "beat": "P3 Calor atrapado · Aire fresco enfría batería",
+      "t0": 14.8,
+      "t1": 17.2,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Afuera, el aire la enfría rápido…",
+      "camera": {
+        "move": "arcRight",
+        "exact": true,
+        "from": [26.8, 1.85, -12.6],
+        "to": [28.4, 1.8, -12.9],
+        "lookAt": [28.0, 1.65, -17.36],
+        "lens": 34
+      },
+      "props": [
+        {
+          "name": "aire_frio_flechas",
+          "visible": true,
+          "from": [-1.2, 1.68, -1.1],
+          "moveTo": [1.1, 1.68, -1.1]
+        }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 56 }],
+      "sfx": [{ "at": 0.15, "type": "whoosh" }]
+    },
+    {
+      "id": "s09",
+      "beat": "P3 Calor atrapado · flashCut espuma cae y encierra calor",
+      "t0": 17.2,
+      "t1": 19.5,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "flashCut",
+      "narration": "pero la almohada encierra ese calor.",
+      "camera": {
+        "move": "snapZoom",
+        "exact": true,
+        "from": [28.0, 2.25, -11.4],
+        "to": [28.0, 1.95, -12.2],
+        "lookAt": [28.0, 1.68, -17.36],
+        "lens": 34
+      },
+      "props": [
+        {
+          "name": "espuma_almohada_capas",
+          "visible": true,
+          "from": [0, 5.4, -1.45],
+          "moveTo": [0, 2.95, -1.45]
+        },
+        { "name": "bateria_caliente", "visible": true },
+        { "name": "flechas_calor_rojas", "visible": true, "bounce": { "amp": 0.16, "freq": 3.0 } }
+      ],
+      "actors": [],
+      "fx": [{ "type": "impact-lines", "at": 0.18, "duration": 0.42, "pos": [28.0, 2.45, -16.8] }],
+      "sfx": [{ "at": 0.16, "type": "thud" }]
+    },
+    {
+      "id": "s10",
+      "beat": "P4 Efecto termo · revealPullback cobijas cerrando caja térmica",
+      "t0": 19.5,
+      "t1": 22.0,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "La espuma y las cobijas",
+      "camera": {
+        "move": "revealPullback",
+        "exact": true,
+        "from": [28.0, 2.1, -12.2],
+        "to": [28.4, 2.8, -10.8],
+        "lookAt": [28.0, 1.85, -17.36],
+        "lens": 32
+      },
+      "props": [
+        { "name": "espuma_almohada_capas", "visible": true },
+        {
+          "name": "cobija_termica_capas",
+          "visible": true,
+          "from": [0, 5.6, -1.42],
+          "moveTo": [0, 3.55, -1.42]
+        },
+        { "name": "bateria_caliente", "visible": true },
+        { "name": "flechas_calor_rojas", "visible": true, "bounce": { "amp": 0.14, "freq": 2.6 } }
+      ],
+      "actors": [],
+      "fx": [{ "type": "embers", "count": 28 }],
+      "sfx": [{ "at": 0.2, "type": "thud" }]
+    },
+    {
+      "id": "s11",
+      "beat": "P4 Efecto termo · X-Ray calor rebotando sin salir",
+      "t0": 22.0,
+      "t1": 24.5,
+      "set": "bedroomChargeWorld",
+      "lighting": "fire-disaster",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "funcionan igual que un termo cerrado.",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [27.3, 2.0, -12.1],
+        "to": [28.2, 1.82, -12.9],
+        "lookAt": [28.0, 1.66, -17.36],
+        "lens": 34
+      },
+      "props": [
+        { "name": "maqueta_celular", "xray": true },
+        { "name": "espuma_almohada_capas", "visible": true },
+        { "name": "cobija_termica_capas", "visible": true },
+        { "name": "bateria_caliente", "visible": true },
+        { "name": "flechas_calor_rojas", "visible": true, "bounce": { "amp": 0.2, "freq": 4.2 } }
+      ],
+      "actors": [],
+      "fx": [{ "type": "embers", "count": 46 }],
+      "sfx": [{ "at": 0.12, "type": "sparkle" }]
+    },
+    {
+      "id": "s12",
+      "beat": "P4 Efecto termo · MACRO frontal cable negro doblado con cobre y chispas",
+      "t0": 24.5,
+      "t1": 27.0,
+      "set": "bedroomChargeWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "Y el cable doblado saca chispas.",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [1.14, 0.92, 0.86],
+        "to": [1.10, 0.82, 0.56],
+        "lookAt": [1.08, 0.64, -0.32],
+        "lens": 44
+      },
+      "props": [
+        { "name": "cable_sparks", "visible": true, "bounce": { "amp": 0.04, "freq": 9.0 } }
+      ],
+      "actors": [],
+      "fx": [
+        { "type": "impact-lines", "at": 0.08, "duration": 0.55, "pos": [1.08, 0.66, -0.26], "scale": 0.92 },
+        { "type": "sparkles", "count": 76 }
+      ],
+      "sfx": [{ "at": 0.05, "type": "sparkle" }, { "at": 0.65, "type": "pop" }]
+    },
+    {
+      "id": "s13",
+      "beat": "P5 Daño e inflado · Batería roja oscura con grietas 98°C",
+      "t0": 27.0,
+      "t1": 29.3,
+      "set": "bedroomChargeWorld",
+      "lighting": "fire-disaster",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "Primero la batería se daña",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [28.0, 1.75, -13.2],
+        "to": [28.0, 1.65, -14.0],
+        "lookAt": [28.0, 1.62, -17.36],
+        "lens": 40
+      },
+      "props": [
+        { "name": "bateria_grietas", "visible": true },
+        { "name": "flechas_calor_rojas", "visible": true, "bounce": { "amp": 0.1, "freq": 3.2 } }
+      ],
+      "actors": [],
+      "fx": [{ "type": "embers", "count": 48 }],
+      "sfx": [{ "at": 0.1, "type": "thud" }]
+    },
+    {
+      "id": "s14",
+      "beat": "P5 Daño e inflado · snapZoom alerta térmica con amigo1 cerca",
+      "t0": 29.3,
+      "t1": 31.6,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "y el teléfono se alenta.",
+      "camera": {
+        "move": "snapZoom",
+        "from": [0.15, 1.24, 4.15],
+        "to": [0.0, 1.18, 3.75],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 34
+      },
+      "props": [
+        { "name": "celular_hero", "from": [-0.35, 0.85, 0.1] },
+        { "name": "phone_screen_video", "visible": false },
+        { "name": "phone_screen_warning", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "amigo1",
+          "pos": [0.0, 0.0, 1.2],
+          "facing": -1,
+          "pose": "facepalm",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "worried", "mouth": "grimace", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.08, "type": "pop" }]
+    },
+    {
+      "id": "s15",
+      "beat": "P5 Daño e inflado · X-Ray + scaleTo batería hinchada como globo",
+      "t0": 31.6,
+      "t1": 34.0,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "Luego la pila se infla adentro.",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [27.2, 1.85, -12.6],
+        "to": [28.0, 1.72, -13.1],
+        "lookAt": [28.0, 1.62, -17.36],
+        "lens": 36
+      },
+      "props": [
+        { "name": "maqueta_celular", "xray": true },
+        { "name": "bateria_grietas", "visible": true },
+        {
+          "name": "bateria_litio",
+          "scaleFrom": [1.0, 1.0, 1.0],
+          "scaleTo": [1.45, 1.38, 1.85]
+        }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [25.8, 0.0, -14.8],
+          "facing": 1,
+          "pose": "shrug",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "impact-lines", "at": 0.25, "duration": 0.55, "pos": [28.0, 1.65, -17.1] }],
+      "sfx": [{ "at": 0.12, "type": "pop" }]
+    },
+    {
+      "id": "s16",
+      "beat": "P6 Segundo gancho · snapZoom cercano heroFlow cuerpo entero",
+      "t0": 34.0,
+      "t1": 36.2,
+      "set": "bedroomChargeWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "¿Y si la pila falla ahí?",
+      "camera": {
+        "move": "snapZoom",
+        "from": [0.2, 1.18, 4.15],
+        "to": [0.0, 1.12, 3.7],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 34
+      },
+      "props": [
+        { "name": "almohada_hero", "scaleTo": [1.26, 1.35, 1.18] },
+        { "name": "pillow_heat_glow", "visible": true },
+        { "name": "pillow_smoke_plumes", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 1.2],
+          "facing": -1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "one-up", "mouth": "talk-o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "smoke", "count": 32, "pos": [-0.78, 1.02, -1.0] }],
+      "sfx": [{ "at": 0.05, "type": "pop" }]
+    },
+    {
+      "id": "s17",
+      "beat": "P6 Segundo gancho · Handheld batería vibrando humo a presión",
+      "t0": 36.2,
+      "t1": 38.6,
+      "set": "bedroomChargeWorld",
+      "lighting": "fire-disaster",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "El litio reacciona por dentro…",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.045,
+        "exact": true,
+        "from": [28.0, 1.78, -12.9],
+        "to": [28.0, 1.72, -13.4],
+        "lookAt": [28.0, 1.65, -17.36],
+        "lens": 36
+      },
+      "props": [
+        { "name": "bateria_grietas", "visible": true },
+        { "name": "bateria_litio", "scaleTo": [1.5, 1.4, 1.9], "bounce": { "amp": 0.08, "freq": 10.0 } },
+        { "name": "humo_bateria", "visible": true, "bounce": { "amp": 0.14, "freq": 6.0 } }
+      ],
+      "actors": [],
+      "fx": [{ "type": "smoke", "count": 64, "pos": [28.0, 2.35, -17.2] }],
+      "sfx": [{ "at": 0.08, "type": "whoosh" }]
+    },
+    {
+      "id": "s18",
+      "beat": "P6 Segundo gancho · flashCut explosivo llamas y plumas cerca de cama",
+      "t0": 38.6,
+      "t1": 41.0,
+      "set": "bedroomChargeWorld",
+      "lighting": "fire-disaster",
+      "softGodRay": true,
+      "transitionIn": "flashCut",
+      "narration": "¡y estalla en fuego en segundos!",
+      "camera": {
+        "move": "snapZoom",
+        "exact": true,
+        "from": [0.25, 1.45, 2.15],
+        "to": [0.0, 1.32, 1.75],
+        "lookAt": [-0.55, 0.98, -0.95],
+        "lens": 34
+      },
+      "props": [
+        { "name": "almohada_hero", "exploded": true, "explodeAmount": 0.22 },
+        { "name": "pillow_flames", "visible": true, "bounce": { "amp": 0.14, "freq": 6.0 } },
+        { "name": "plumas_estallido", "visible": true, "bounce": { "amp": 0.28, "freq": 2.4 } }
+      ],
+      "actors": [],
+      "fx": [
+        { "type": "debris", "count": 78, "pos": [-0.68, 1.15, -0.95] },
+        { "type": "impact-lines", "at": 0.02, "duration": 0.52, "pos": [-0.68, 1.15, -0.88], "scale": 1.45 }
+      ],
+      "lightEvents": [{ "at": 0.0, "duration": 0.45, "type": "explosion-flare" }],
+      "sfx": [{ "at": 0.02, "type": "thud" }, { "at": 0.18, "type": "whoosh" }]
+    },
+    {
+      "id": "s19",
+      "beat": "P7 Incendio · Cama echando llamas naranjas vivas y plumas",
+      "t0": 41.0,
+      "t1": 43.3,
+      "set": "bedroomChargeWorld",
+      "lighting": "fire-disaster",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Tu almohada prende de volada",
+      "camera": {
+        "move": "arcRight",
+        "exact": true,
+        "from": [1.15, 2.35, 2.35],
+        "to": [0.25, 2.15, 2.55],
+        "lookAt": [-0.45, 0.98, -0.95],
+        "lens": 34
+      },
+      "props": [
+        { "name": "pillow_flames", "visible": true, "scaleTo": 1.52, "bounce": { "amp": 0.1, "freq": 5.5 } },
+        { "name": "pillow_heat_glow", "visible": true },
+        { "name": "plumas_estallido", "visible": true, "bounce": { "amp": 0.18, "freq": 1.8 } }
+      ],
+      "actors": [],
+      "fx": [
+        { "type": "embers", "count": 64 },
+        { "type": "debris", "count": 32, "pos": [-0.68, 1.25, -0.95] }
+      ],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s20",
+      "beat": "P7 Incendio · whipPan cercano amigo1 frente a fuego vivo",
+      "t0": 43.3,
+      "t1": 45.6,
+      "set": "bedroomChargeWorld",
+      "lighting": "fire-disaster",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "llenando el cuarto de humo",
+      "camera": {
+        "move": "whipPan",
+        "from": [-0.45, 1.28, 4.15],
+        "to": [0.25, 1.24, 3.85],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 32
+      },
+      "props": [
+        { "name": "pillow_flames", "visible": true, "scaleTo": 1.42, "bounce": { "amp": 0.08, "freq": 5.0 } },
+        { "name": "humo_cuarto", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "amigo1",
+          "pos": [0.0, 0.0, 1.2],
+          "facing": -1,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "smoke", "count": 36, "pos": [-0.55, 1.45, -0.8] }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }]
+    },
+    {
+      "id": "s21",
+      "beat": "P7 Incendio · Seguimiento cercano heroFlow corriendo hacia puerta",
+      "t0": 45.6,
+      "t1": 48.0,
+      "set": "bedroomChargeWorld",
+      "lighting": "fire-disaster",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "antes de que logres despertar.",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.2, 1.24, 3.9],
+        "to": [2.05, 1.24, 3.65],
+        "lookAt": [0.0, 0.96, 1.0],
+        "lookAtTo": [2.25, 0.96, 0.8],
+        "lens": 32
+      },
+      "props": [
+        { "name": "pillow_flames", "visible": true, "scaleTo": 1.38 }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 1.0],
+          "moveTo": [2.4, 0.0, 0.8],
+          "cycle": "run",
+          "jumpArc": 0.25,
+          "facing": 1,
+          "pose": "panic-run",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "embers", "count": 52 }],
+      "sfx": [{ "at": 0.05, "type": "thud" }, { "at": 0.55, "type": "whoosh" }]
+    },
+    {
+      "id": "s22",
+      "beat": "P8 Remate seguro · flashCut luminoso colocando celular en mesa dura",
+      "t0": 48.0,
+      "t1": 50.2,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "flashCut",
+      "narration": "Mejor déjalo en una mesa dura",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.15, 1.24, 4.1],
+        "to": [0.25, 1.20, 3.75],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 34
+      },
+      "props": [
+        { "name": "window_sky_night", "visible": false },
+        { "name": "window_sky_morning", "visible": true },
+        { "name": "celular_hero", "from": [1.55, 1.02, -0.95], "moveTo": [1.84, 0.75, -1.16] },
+        { "name": "phone_screen_video", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 1.2],
+          "facing": 1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 42 }],
+      "sfx": [{ "at": 0.14, "type": "pop" }]
+    },
+    {
+      "id": "s23",
+      "beat": "P8 Remate seguro · arcLeft heroFlow en tenis Jordan + aire fresco mesa",
+      "t0": 50.2,
+      "t1": 52.5,
+      "set": "bedroomChargeWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "donde corra el aire frío…",
+      "camera": {
+        "move": "arcLeft",
+        "from": [0.45, 0.36, 4.05],
+        "to": [-0.25, 0.42, 3.8],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 32
+      },
+      "props": [
+        { "name": "window_sky_night", "visible": false },
+        { "name": "window_sky_morning", "visible": true },
+        { "name": "celular_hero", "from": [1.84, 0.75, -1.16] },
+        { "name": "phone_screen_video", "visible": true },
+        { "name": "aire_fresco_mesa", "visible": true, "bounce": { "amp": 0.08, "freq": 2.4 } }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 1.2],
+          "facing": 1,
+          "pose": "hand-on-hip",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 58 }],
+      "sfx": [{ "at": 0.12, "type": "sparkle" }]
+    },
+    {
+      "id": "s24",
+      "beat": "P8 Remate seguro · revealPullback limpio heroFlow cuerpo entero",
+      "t0": 52.5,
+      "t1": 55.0,
+      "set": "bedroomChargeWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "nunca debajo de tu cabeza.",
+      "camera": {
+        "move": "revealPullback",
+        "from": [0.0, 1.25, 3.8],
+        "to": [0.0, 2.05, 3.4],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 32
+      },
+      "props": [
+        { "name": "window_sky_night", "visible": false },
+        { "name": "window_sky_morning", "visible": true },
+        { "name": "celular_hero", "from": [1.84, 0.75, -1.16] },
+        { "name": "phone_screen_video", "visible": true },
+        { "name": "aire_fresco_mesa", "visible": true, "bounce": { "amp": 0.06, "freq": 2.0 } }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 1.2],
+          "facing": 1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 46 }],
+      "sfx": [{ "at": 0.05, "type": "pop" }]
+    }
+  ]
+}
